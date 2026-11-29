@@ -1,28 +1,28 @@
 {
   "zone": "Windows 专区",
-  "updated": "2026-11-28",
+  "updated": "2026-11-29",
   "name": "日程表 Win7 版",
-  "label": "2026-11-28 15:45",
-  "version": "20261128_1545",
-  "date": "2026-11-28",
-  "file": "日程表_Win7_20261128_1545.zip",
-  "size": 74750544,
-  "sha256": "7D0DD45FBDB05DC725057AD2A481C39EDA6CBB9AC4BD8D16B53EC49241A2C8E3",
+  "label": "2026-11-29 16:45",
+  "version": "20261129_1645",
+  "date": "2026-11-29",
+  "file": "日程表_Win7_20261129_1645.zip",
+  "size": 74758427,
+  "sha256": "CE9394A9665359F43C85197A7058E04978075751527B245518CF02D0562C281C",
   "latest": true,
-  "desc": "Python 日程表 Win7 兼容版（自用）：彻底修复更新最后一步回滚。根因是 PyInstaller onefile 把 _PYI_ARCHIVE_FILE 等环境变量传给更新脚本，新 exe 与旧 exe 同路径导致新 exe 跳过解压、启动即退出；本版启动更新脚本前清理这些变量。注意：从 1310 及更早版本升级需手动替换一次 exe（退出程序后用包内 exe 覆盖旧文件），之后程序内更新即可正常。其余不变：单实例/单日历、日历标题跟随月份、自签名+Ed25519 清单签名、单表存档。",
-  "signature": "6/MfiUJ9yjPaxTn+TribwzSBhrSg9CCatTmgmWv8IX+GqYjArUe/WvpULDMn621jlkB63PdH3zsQiQ7B9fcvBA==",
+  "desc": "日程表 Win7 兼容版（自用）：数据安全与性能加固。Excel 改为原子写（.tmp 校验 + .bak + 原子替换），首表有合并/公式/额外列时拒绝覆盖并提示另存；无变更不写盘；云同步改单线程只发最新快照（revision、退出前 flush、删除墓碑）；写盘失败按原索引回滚；日历按日期建索引；脏日期容错；配置原子写。",
+  "signature": "ezpfcDwRVk0su/vNE+/St0rpDk0p9vveO5R3Icj8OWW0VtkRpN+M3yPIoVQJ41Ds643DjSGRFLHwIvsYxFdbDg==",
   "files": [
     {
       "name": "日程表 Win7 版",
-      "label": "2026-11-28 15:45",
-      "version": "20261128_1545",
-      "date": "2026-11-28",
-      "file": "日程表_Win7_20261128_1545.zip",
-      "size": 74750544,
-      "sha256": "7D0DD45FBDB05DC725057AD2A481C39EDA6CBB9AC4BD8D16B53EC49241A2C8E3",
+      "label": "2026-11-29 16:45",
+      "version": "20261129_1645",
+      "date": "2026-11-29",
+      "file": "日程表_Win7_20261129_1645.zip",
+      "size": 74758427,
+      "sha256": "CE9394A9665359F43C85197A7058E04978075751527B245518CF02D0562C281C",
       "latest": true,
-      "desc": "Python 日程表 Win7 兼容版（自用）：彻底修复更新最后一步回滚。根因是 PyInstaller onefile 把 _PYI_ARCHIVE_FILE 等环境变量传给更新脚本，新 exe 与旧 exe 同路径导致新 exe 跳过解压、启动即退出；本版启动更新脚本前清理这些变量。注意：从 1310 及更早版本升级需手动替换一次 exe（退出程序后用包内 exe 覆盖旧文件），之后程序内更新即可正常。其余不变：单实例/单日历、日历标题跟随月份、自签名+Ed25519 清单签名、单表存档。",
-      "signature": "6/MfiUJ9yjPaxTn+TribwzSBhrSg9CCatTmgmWv8IX+GqYjArUe/WvpULDMn621jlkB63PdH3zsQiQ7B9fcvBA=="
+      "desc": "日程表 Win7 兼容版（自用）：数据安全与性能加固。Excel 改为原子写（.tmp 校验 + .bak + 原子替换），首表有合并/公式/额外列时拒绝覆盖并提示另存；无变更不写盘；云同步改单线程只发最新快照（revision、退出前 flush、删除墓碑）；写盘失败按原索引回滚；日历按日期建索引；脏日期容错；配置原子写。",
+      "signature": "ezpfcDwRVk0su/vNE+/St0rpDk0p9vveO5R3Icj8OWW0VtkRpN+M3yPIoVQJ41Ds643DjSGRFLHwIvsYxFdbDg=="
     }
   ]
 }
