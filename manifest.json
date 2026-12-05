@@ -1,28 +1,28 @@
 {
   "zone": "Windows 专区",
-  "updated": "2026-11-29",
+  "updated": "2026-12-05",
   "name": "日程表 Win7 版",
-  "label": "2026-11-29 16:45",
-  "version": "20261129_1645",
-  "date": "2026-11-29",
-  "file": "日程表_Win7_20261129_1645.zip",
-  "size": 74758427,
-  "sha256": "CE9394A9665359F43C85197A7058E04978075751527B245518CF02D0562C281C",
+  "label": "2026-12-05 09:05",
+  "version": "20261205_0905",
+  "date": "2026-12-05",
+  "file": "日程表_Win7_20261205_0905.zip",
+  "size": 75486014,
+  "sha256": "3D1959D326ED16D88BDC41E211A4FF94570CEBFD52F6C7C922D38BC9B858E129",
   "latest": true,
-  "desc": "日程表 Win7 兼容版（自用）：数据安全与性能加固。Excel 改为原子写（.tmp 校验 + .bak + 原子替换），首表有合并/公式/额外列时拒绝覆盖并提示另存；无变更不写盘；云同步改单线程只发最新快照（revision、退出前 flush、删除墓碑）；写盘失败按原索引回滚；日历按日期建索引；脏日期容错；配置原子写。",
-  "signature": "ezpfcDwRVk0su/vNE+/St0rpDk0p9vveO5R3Icj8OWW0VtkRpN+M3yPIoVQJ41Ds643DjSGRFLHwIvsYxFdbDg==",
+  "desc": "日程表 Win7 兼容版（自用）：新增全局文字颜色与文字加粗（预设色板+自定义取色），主窗口正文、倒计时标题、日历日期同步生效；蓝底对比度不足时自动回落白字。另修复配置带 BOM 时全部设置回落默认的问题。",
+  "signature": "5nkqj51RnHWLGdsYnr4F/AIf16hEMY7I9UZql0vWl2y4BAhd6yGZ2KqqawfYvd0AvitYEwGVZ9Q5oAjlYZQLBQ==",
   "files": [
     {
       "name": "日程表 Win7 版",
-      "label": "2026-11-29 16:45",
-      "version": "20261129_1645",
-      "date": "2026-11-29",
-      "file": "日程表_Win7_20261129_1645.zip",
-      "size": 74758427,
-      "sha256": "CE9394A9665359F43C85197A7058E04978075751527B245518CF02D0562C281C",
+      "label": "2026-12-05 09:05",
+      "version": "20261205_0905",
+      "date": "2026-12-05",
+      "file": "日程表_Win7_20261205_0905.zip",
+      "size": 75486014,
+      "sha256": "3D1959D326ED16D88BDC41E211A4FF94570CEBFD52F6C7C922D38BC9B858E129",
       "latest": true,
-      "desc": "日程表 Win7 兼容版（自用）：数据安全与性能加固。Excel 改为原子写（.tmp 校验 + .bak + 原子替换），首表有合并/公式/额外列时拒绝覆盖并提示另存；无变更不写盘；云同步改单线程只发最新快照（revision、退出前 flush、删除墓碑）；写盘失败按原索引回滚；日历按日期建索引；脏日期容错；配置原子写。",
-      "signature": "ezpfcDwRVk0su/vNE+/St0rpDk0p9vveO5R3Icj8OWW0VtkRpN+M3yPIoVQJ41Ds643DjSGRFLHwIvsYxFdbDg=="
+      "desc": "日程表 Win7 兼容版（自用）：新增全局文字颜色与文字加粗（预设色板+自定义取色），主窗口正文、倒计时标题、日历日期同步生效；蓝底对比度不足时自动回落白字。另修复配置带 BOM 时全部设置回落默认的问题。",
+      "signature": "5nkqj51RnHWLGdsYnr4F/AIf16hEMY7I9UZql0vWl2y4BAhd6yGZ2KqqawfYvd0AvitYEwGVZ9Q5oAjlYZQLBQ=="
     }
   ]
 }
