@@ -1,28 +1,28 @@
 {
   "zone": "Windows 专区",
-  "updated": "2026-12-05",
+  "updated": "2026-12-11",
   "name": "日程表 Win7 版",
-  "label": "2026-12-05 09:05",
-  "version": "20261205_0905",
-  "date": "2026-12-05",
-  "file": "日程表_Win7_20261205_0905.zip",
-  "size": 75486014,
-  "sha256": "3D1959D326ED16D88BDC41E211A4FF94570CEBFD52F6C7C922D38BC9B858E129",
+  "label": "2026-12-11 18:05",
+  "version": "20261211_1805",
+  "date": "2026-12-11",
+  "file": "日程表_Win7_20261211_1805.zip",
+  "size": 75488409,
+  "sha256": "E535391D050902955DC28841AEC87E6599ECFABBB151875FE34DB0D2D689C97B",
   "latest": true,
-  "desc": "日程表 Win7 兼容版（自用）：新增全局文字颜色与文字加粗（预设色板+自定义取色），主窗口正文、倒计时标题、日历日期同步生效；蓝底对比度不足时自动回落白字。另修复配置带 BOM 时全部设置回落默认的问题。",
-  "signature": "5nkqj51RnHWLGdsYnr4F/AIf16hEMY7I9UZql0vWl2y4BAhd6yGZ2KqqawfYvd0AvitYEwGVZ9Q5oAjlYZQLBQ==",
+  "desc": "日程表 Win7 兼容版（自用）：修复跨年后旧事件永不过期（Excel 新增 year 列，老文件自动回填年份）。",
+  "signature": "Yq+pjZSdyTlhHVi37ryq6ew1AyiXwt20D4R5B91KgqRtTIypbuAL9NB1/uFnWozO3o2l0oLcr9kajjhLCyx9Bw==",
   "files": [
     {
       "name": "日程表 Win7 版",
-      "label": "2026-12-05 09:05",
-      "version": "20261205_0905",
-      "date": "2026-12-05",
-      "file": "日程表_Win7_20261205_0905.zip",
-      "size": 75486014,
-      "sha256": "3D1959D326ED16D88BDC41E211A4FF94570CEBFD52F6C7C922D38BC9B858E129",
+      "label": "2026-12-11 18:05",
+      "version": "20261211_1805",
+      "date": "2026-12-11",
+      "file": "日程表_Win7_20261211_1805.zip",
+      "size": 75488409,
+      "sha256": "E535391D050902955DC28841AEC87E6599ECFABBB151875FE34DB0D2D689C97B",
       "latest": true,
-      "desc": "日程表 Win7 兼容版（自用）：新增全局文字颜色与文字加粗（预设色板+自定义取色），主窗口正文、倒计时标题、日历日期同步生效；蓝底对比度不足时自动回落白字。另修复配置带 BOM 时全部设置回落默认的问题。",
-      "signature": "5nkqj51RnHWLGdsYnr4F/AIf16hEMY7I9UZql0vWl2y4BAhd6yGZ2KqqawfYvd0AvitYEwGVZ9Q5oAjlYZQLBQ=="
+      "desc": "日程表 Win7 兼容版（自用）：修复跨年后旧事件永不过期（Excel 新增 year 列，老文件自动回填年份）。",
+      "signature": "Yq+pjZSdyTlhHVi37ryq6ew1AyiXwt20D4R5B91KgqRtTIypbuAL9NB1/uFnWozO3o2l0oLcr9kajjhLCyx9Bw=="
     }
   ]
 }
