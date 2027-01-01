@@ -1,28 +1,28 @@
 {
   "zone": "Windows 专区",
-  "updated": "2026-12-31",
+  "updated": "2027-01-01",
   "name": "日程表 Win7 版",
-  "label": "2026-12-31 22:25",
-  "version": "20261231_2225",
-  "date": "2026-12-31",
-  "file": "日程表_Win7_20261231_2225.zip",
-  "size": 74762447,
-  "sha256": "6A4C2F140E02F1830715EE9167E094E9AE148D34FA107C9183694063FDC88EDB",
+  "label": "2027-01-01 09:42",
+  "version": "20270101_0942",
+  "date": "2027-01-01",
+  "file": "日程表_Win7_20270101_0942.zip",
+  "size": 74762825,
+  "sha256": "14BC2C87916C3A9B9DCB663063CB5E6D12DFFBCFCB72893ADEA00ACAFEEFCB36",
   "latest": true,
-  "desc": "日程表 Win7 兼容版（自用）：修复表格显示 12.30、桌面却显示 12.3（按单元格数字格式还原显示文本，所见即所得）。",
-  "signature": "kH6qDKQlGyI3eLxElf2wLCsLo9/5QRGiSZI7Scscd0BAvYugRcKB6ZEkNl/tP2Ldobrd5gW6GC8m6IUR/v2nCw==",
+  "desc": "日程表 Win7 兼容版（自用）：修复跨年后往年记录被当成今年（年份推断优先用完成时间，并可人工确认一次）。",
+  "signature": "WiI0F0ZKGt0i7QMiUpA6EawNX5f97DDQJYJ+LtzR7wB2k9WUUG/3xEQmrCJC5o+qOMVRMCCSTE2Ad+DdPeV/Dg==",
   "files": [
     {
       "name": "日程表 Win7 版",
-      "label": "2026-12-31 22:25",
-      "version": "20261231_2225",
-      "date": "2026-12-31",
-      "file": "日程表_Win7_20261231_2225.zip",
-      "size": 74762447,
-      "sha256": "6A4C2F140E02F1830715EE9167E094E9AE148D34FA107C9183694063FDC88EDB",
+      "label": "2027-01-01 09:42",
+      "version": "20270101_0942",
+      "date": "2027-01-01",
+      "file": "日程表_Win7_20270101_0942.zip",
+      "size": 74762825,
+      "sha256": "14BC2C87916C3A9B9DCB663063CB5E6D12DFFBCFCB72893ADEA00ACAFEEFCB36",
       "latest": true,
-      "desc": "日程表 Win7 兼容版（自用）：修复表格显示 12.30、桌面却显示 12.3（按单元格数字格式还原显示文本，所见即所得）。",
-      "signature": "kH6qDKQlGyI3eLxElf2wLCsLo9/5QRGiSZI7Scscd0BAvYugRcKB6ZEkNl/tP2Ldobrd5gW6GC8m6IUR/v2nCw=="
+      "desc": "日程表 Win7 兼容版（自用）：修复跨年后往年记录被当成今年（年份推断优先用完成时间，并可人工确认一次）。",
+      "signature": "WiI0F0ZKGt0i7QMiUpA6EawNX5f97DDQJYJ+LtzR7wB2k9WUUG/3xEQmrCJC5o+qOMVRMCCSTE2Ad+DdPeV/Dg=="
     }
   ]
 }
