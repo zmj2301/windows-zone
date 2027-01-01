@@ -2,27 +2,27 @@
   "zone": "Windows 专区",
   "updated": "2027-01-01",
   "name": "日程表 Win7 版",
-  "label": "2027-01-01 09:42",
-  "version": "20270101_0942",
+  "label": "2027-01-01 18:42",
+  "version": "20270101_1842",
   "date": "2027-01-01",
-  "file": "日程表_Win7_20270101_0942.zip",
-  "size": 74762825,
-  "sha256": "14BC2C87916C3A9B9DCB663063CB5E6D12DFFBCFCB72893ADEA00ACAFEEFCB36",
+  "file": "日程表_Win7_20270101_1842.zip",
+  "size": 74767769,
+  "sha256": "5FB0ABEA0B59F3B4622C8B2DAA779FE86E48F02C48AE59717D08EC97683C374C",
   "latest": true,
-  "desc": "日程表 Win7 兼容版（自用）：修复跨年后往年记录被当成今年（年份推断优先用完成时间，并可人工确认一次）。",
-  "signature": "WiI0F0ZKGt0i7QMiUpA6EawNX5f97DDQJYJ+LtzR7wB2k9WUUG/3xEQmrCJC5o+qOMVRMCCSTE2Ad+DdPeV/Dg==",
+  "desc": "日程表 Win7 兼容版（自用）：新建表格改为五列含年份；老文件年份按完成时间推断并可人工确认。",
+  "signature": "se+V+ecIVhAiWxjNmKWgrBydnQWKl2oceUO2CrpZp9eMDlo5txgR/7qthmT0XHSDEAWpoNf9oTJoJl5kiPxkDw==",
   "files": [
     {
       "name": "日程表 Win7 版",
-      "label": "2027-01-01 09:42",
-      "version": "20270101_0942",
+      "label": "2027-01-01 18:42",
+      "version": "20270101_1842",
       "date": "2027-01-01",
-      "file": "日程表_Win7_20270101_0942.zip",
-      "size": 74762825,
-      "sha256": "14BC2C87916C3A9B9DCB663063CB5E6D12DFFBCFCB72893ADEA00ACAFEEFCB36",
+      "file": "日程表_Win7_20270101_1842.zip",
+      "size": 74767769,
+      "sha256": "5FB0ABEA0B59F3B4622C8B2DAA779FE86E48F02C48AE59717D08EC97683C374C",
       "latest": true,
-      "desc": "日程表 Win7 兼容版（自用）：修复跨年后往年记录被当成今年（年份推断优先用完成时间，并可人工确认一次）。",
-      "signature": "WiI0F0ZKGt0i7QMiUpA6EawNX5f97DDQJYJ+LtzR7wB2k9WUUG/3xEQmrCJC5o+qOMVRMCCSTE2Ad+DdPeV/Dg=="
+      "desc": "日程表 Win7 兼容版（自用）：新建表格改为五列含年份；老文件年份按完成时间推断并可人工确认。",
+      "signature": "se+V+ecIVhAiWxjNmKWgrBydnQWKl2oceUO2CrpZp9eMDlo5txgR/7qthmT0XHSDEAWpoNf9oTJoJl5kiPxkDw=="
     }
   ]
 }
